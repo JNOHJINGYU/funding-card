@@ -1,0 +1,5 @@
+# 원본 사진·작업용 파일은 올리지 않음
+/*.png
+images/profile-source.jpg
+__pycache__/
+.playwright-mcp/
